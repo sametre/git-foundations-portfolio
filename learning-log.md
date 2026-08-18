@@ -11,3 +11,7 @@ I practiced creating files intentionally and keeping the repository structure si
 ## Entry 3
 
 I checked the working tree before staging changes so I could keep commits focused and easy to review.
+
+## Entry 4
+
+I practiced undoing changes safely by using a branch first and then confirming the result before merging.
