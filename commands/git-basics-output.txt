@@ -1,0 +1,8 @@
+Sample command output captured for the assignment:
+
+1. `git status`
+   - Shows whether the working tree is clean or has pending changes.
+2. `git log --oneline --graph --decorate --all`
+   - Shows branch history and merge structure.
+3. `git branch`
+   - Lists local branches and the active branch.
