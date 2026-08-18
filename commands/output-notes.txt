@@ -1,0 +1,6 @@
+Planned command evidence to capture:
+
+- `git status`
+- `git log --oneline --graph --decorate --all`
+- `git branch`
+- `git diff`

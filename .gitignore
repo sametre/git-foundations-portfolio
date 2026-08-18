@@ -1,0 +1,9 @@
+*.log
+.DS_Store
+screenshots/*.png
+screenshots/*.jpg
+screenshots/*.jpeg
+screenshots/*.webp
+screenshots/*.gif
+commands/*.tmp
+node_modules/
