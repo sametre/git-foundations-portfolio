@@ -1,0 +1,22 @@
+# Week 1 Research: Why source control is essential for Salesforce developers and how Git differs from GitHub
+
+Source control is one of the most important habits a Salesforce developer can build because Salesforce work changes quickly, touches shared environments, and often involves metadata that must stay consistent across development, testing, and deployment. In Salesforce DX guidance, Salesforce recommends storing project metadata in a source control system such as GitHub so the team can keep changes organized and reproducible. That matters because Salesforce development is not only about writing code. It also includes configuration, permissions, objects, flows, and other metadata that can be difficult to recover if changes are made directly in an org without version history. Salesforce’s own documentation emphasizes moving metadata into a source control system so teams can develop with more consistency and control. [1][2]
+
+Source control helps Salesforce developers in several practical ways. First, it creates a history of every change, so if a flow, Lightning component, permission set, or Apex class breaks something, the team can trace when the change happened and roll back safely. Second, it supports collaboration. Multiple developers can work at the same time without overwriting each other’s work because each person can use branches for isolated changes. Third, it makes review easier. A pull request lets teammates inspect what changed before it reaches the main branch, which reduces accidental mistakes and improves quality. GitHub’s documentation explains that Git tracks changes to files, records project history, and helps merge work safely. [3]
+
+Git and GitHub are related, but they are not the same thing. Git is the version control system itself. It lives on your computer and manages snapshots of your files, branches, merges, and history. GitHub is a cloud platform built on top of Git. It hosts Git repositories and adds collaboration tools such as pull requests, issues, code review, project tracking, and team discussion. In simple terms, Git is the engine and GitHub is the shared online service that helps teams use that engine together. GitHub’s documentation states that GitHub is based on Git and adds planning and collaboration tools on top of it. [3][4]
+
+This difference is important in a Salesforce classroom workflow. For example, in a class project a student might create a feature branch to update a profile assignment, test a metadata change, and then merge it back into `main` after review. That exact pattern is what feature-branch workflows are designed for. Atlassian’s Git tutorial shows that feature branches keep work isolated until the feature is complete, and Git merge combines branches into one unified history. [5][6] In practice, this means a Salesforce student can try a change to a Flow or Apex class in a branch, check the result, and merge it only when it is ready. That reduces risk and keeps the main project stable.
+
+Source control also supports safer undoing. If a student or developer makes a mistake, Git makes it possible to inspect the history, compare commits, and restore a previous version. That is much safer than manually trying to rebuild a lost change inside a Salesforce org. For classroom work, this is especially useful because the assignment usually expects students to demonstrate clean commit habits, branch work, and recovery skills. A well-organized repository becomes proof of the process, not just the final result.
+
+In conclusion, source control is essential for Salesforce developers because it protects work, supports collaboration, and makes deployments more reliable. Git provides the version history and branching system, while GitHub adds the shared collaboration layer teams use to coordinate work. For our classroom Salesforce project, this means we should keep metadata and project files under Git, use branches for changes, review commits carefully, and merge only when changes are ready. That workflow helps us build habits that are not only good for class, but also aligned with real Salesforce development practice.
+
+## Sources
+
+1. Salesforce Developer Docs, Salesforce DX Developer Guide: source control guidance
+2. Salesforce Developer Docs, Move Metadata from Production to Your Local File System
+3. GitHub Docs, About Git
+4. GitHub Docs, What is GitHub?
+5. Atlassian Git Tutorial, Git Feature Branch Workflow
+6. Atlassian Git Tutorial, Git Merge
