@@ -7,3 +7,7 @@ I set up a personal Git practice repository for the Salesforce assignment and or
 ## Entry 2
 
 I practiced creating files intentionally and keeping the repository structure simple.
+
+## Entry 3
+
+I checked the working tree before staging changes so I could keep commits focused and easy to review.

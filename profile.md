@@ -4,6 +4,7 @@
 - GitHub: `sametre`
 - Practice focus: Git basics, commit discipline, branching, and safe recovery
 - Repository type: Personal practice portfolio
+- Location: `SalesForce/git-foundations-portfolio`
 
 ## Git configuration notes
 
